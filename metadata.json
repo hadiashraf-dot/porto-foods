@@ -1,0 +1,6 @@
+{
+  "name": "Porto-1",
+  "description": "Domain-separated Customer Services portal and Owner Dashboard for Porto-1 with hostname routing, request tracking, and DNS isolation setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
